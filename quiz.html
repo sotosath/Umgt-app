@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Find your pack | Ultimate Metal Guitar Tones</title>
+<title>Find your tone | Ultimate Metal Guitar Tones</title>
 <meta name="description" content="Answer two quick questions and find the metal amp captures and profiles for your rig.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap">
 <style>
@@ -55,7 +55,7 @@ function draw(){
  const nav=el('div','row nav');
  const back=(label,fn)=>{const b=el('button','more',label);b.type='button';b.onclick=fn;nav.append(b)};
  if(!st.pl){
-  app.append(el('h1',null,'Find your pack'),el('p','step','Question 1 of 2: what do you play through?'));
+  app.append(el('h1',null,'Find your tone'),el('p','step','Question 1 of 2: what do you play through?'));
   const o=el('div','opts');
   PL.forEach(([k,t,s])=>{const n=list(k).length;if(n)o.append(option(t,s,n,()=>{st.pl=k;st.snd=k==='ir'?'all':null;draw()}))});
   app.append(o);
